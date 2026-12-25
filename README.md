@@ -35,3 +35,25 @@
 <p align="center">
   <a href="https://github.com/zorodev-studio"><img src="assets/btn-studio.svg" height="50" alt="More from Zorodev"></a>
 </p>
+
+<details>
+<summary>Read this page as text</summary>
+
+**pnid-concept**: A website concept for pnid.io, with WebGL and motion.
+
+**What it does**
+
+- **Fast and static**: Every page is prerendered
+- **WebGL hero**: A shader gradient and a fluid pipe simulation
+- **Motion**: Text reveals and pinned scroll scenes
+- **News pages**: One file adds a new story page
+- **Contact and demo forms**: Ready to wire to any inbox
+- **Legal pages**: Terms, privacy, disclaimer and cookies
+
+**Built with:** Next.js, TypeScript, three.js, Anime.js, Lenis, Lottie
+
+**Source code:** private. This page shows what it is, how it looks and where it runs.
+
+**Contact:** [zorodev.exe@gmail.com](mailto:zorodev.exe@gmail.com?subject=pnid-concept)
+
+</details>
