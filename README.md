@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="pnid-concept: Website for pnid.io, with WebGL and motion">
+  <img src="assets/banner.svg" width="100%" alt="pnid-concept: A website concept for pnid.io, with WebGL and motion">
 </p>
 
 <p align="center">
@@ -19,7 +19,7 @@
 <img src="assets/h-does.svg" height="70" alt="What it does">
 
 <p align="center">
-  <img src="assets/features.svg" width="100%" alt="Fast and static: Every page is prerendered; WebGL hero: A shader gradient and a fluid pipe simulation; Motion: Text reveals and pinned scroll scenes; News pages: One file adds a new story page; Contact and demo forms: Sent straight to the team; Legal pages: Terms, privacy, disclaimer and cookies">
+  <img src="assets/features.svg" width="100%" alt="Fast and static: Every page is prerendered; WebGL hero: A shader gradient and a fluid pipe simulation; Motion: Text reveals and pinned scroll scenes; News pages: One file adds a new story page; Contact and demo forms: Ready to wire to any inbox; Legal pages: Terms, privacy, disclaimer and cookies">
 </p>
 
 <img src="assets/h-built.svg" height="70" alt="Built with">
